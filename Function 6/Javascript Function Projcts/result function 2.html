@@ -1,0 +1,91 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+<script type="text/javascript" language="javascript">
+
+	
+	//first
+	function total()
+	{
+	var h,e,m,sst,gk,computer,t;
+	h=parseInt(document.getElementById("num1").value);
+	e=parseInt(document.getElementById("num2").value);
+	m=parseInt(document.getElementById("num3").value);
+	sst=parseInt(document.getElementById("num4").value);
+	gk=parseInt(document.getElementById("num5").value);
+	computer=parseInt(document.getElementById("num6").value);
+	t=h+e+m+sst+gk+computer;
+	ab.value=t;
+	}	
+	
+	//second
+	function percentage()
+	{
+	var per;
+	per=parseInt(document.getElementById("ab").value);
+	ac.value=per*100/600;
+	}
+	
+	//third
+	function grade()
+	{
+	var g;
+	g=parseInt(document.getElementById("ac").value);
+		if(g>=72)
+		{
+		ad.value="A";
+		}
+		else if(g>=62)
+		{
+		ad.value="B";
+		}
+		else if(g>=52)
+		{
+		ad.value="C";
+		}
+		else if(g<52)
+		{
+		ad.value="D";
+		}
+	}
+	
+	//fourth
+	function result()
+	{
+	var r;
+	r=parseInt(document.getElementById("ac").value);
+		if(r>=52)
+		{
+		ae.value="Congrats! You are Pass";
+		}
+		else if(r<52)
+		{
+		ae.value="Sorry! You are Fail";
+		}
+	}
+	
+</script>
+</head>
+
+<body>
+
+	<input type="text" id="num1" placeholder="Hindi Marks" /><br />
+	<input type="text" id="num2" placeholder="English Marks" /><br />
+	<input type="text" id="num3" placeholder="Marathi Marks" /><br />
+	<input type="text" id="num4" placeholder="SST Marks" /><br />
+	<input type="text" id="num5" placeholder="GK Marks" /><br />
+	<input type="text" id="num6" placeholder="Computer Marks" /><br />
+	<input type="button" value="Total" onclick="total()" />
+	<input type="text" id="ab" /><br />
+	<input type="button" value="Percentage" onclick="percentage()" />
+	<input type="text" id="ac" /><br />
+	<input type="button" value="Grade" onclick="grade()" />
+	<input type="text" id="ad" /><br />
+	<input type="button" value="Result" onclick="result()" />
+	<input type="text" id="ae" />
+	
+
+</body>
+</html>

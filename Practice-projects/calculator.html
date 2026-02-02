@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculater</title>
+</head>
+<body>
+    <script>
+        function add()
+        {
+            var a=parseInt(document.getElementById("num1").value);
+            var b=parseInt(document.getElementById("num2").value);
+            var c=a+b;
+            ab.value=c;
+        }
+
+        function sub()
+        {
+            var a=parseInt(document.getElementById("num1").value);
+            var b=parseInt(document.getElementById("num2").value);
+            var c=a-b;
+            ab.value=c;
+        }
+
+        function mul()
+        {
+            var a=parseInt(document.getElementById("num1").value);
+            var b=parseInt(document.getElementById("num2").value);
+            var c=a*b;
+            ab.value=c;
+        }
+
+        function div()
+        {
+            var a=parseInt(document.getElementById("num1").value);
+            var b=parseInt(document.getElementById("num2").value);
+            var c=a/b;
+            ab.value=c;
+        }
+
+        function rem()
+        {
+            var a=parseInt(document.getElementById("num1").value);
+            var b=parseInt(document.getElementById("num2").value);
+            var c=a%b;
+            ab.value=c;
+        }
+    </script>
+
+    
+
+
+<input type="text" id="num1" placeholder="Value1" autofocus>
+<input type="text" id="num2" placeholder="Value2"><br>
+
+<input type="button" value="Addition" onclick="add()"><br>
+<input type="button" value="Subtraction" onclick="sub()"><br>
+<input type="button" value="Multiplication" onclick="mul()"><br>
+<input type="button" value="Division" onclick="div()"><br>
+<input type="button" value="Remainder" onclick="rem()"><br>
+
+<input type="text" id="ab">
+
+</body>
+</html>

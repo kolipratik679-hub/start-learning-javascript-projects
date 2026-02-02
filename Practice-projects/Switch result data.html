@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>switch result data</title>
+</head>
+<body>
+    <script>
+        function result()
+        {
+            var a=document.getElementById("val1").value;
+
+            switch(a)
+            {
+                case '101':
+                    document.write("Name=Pratik<br> Marks=85%<br> Result=You are first rank");
+                    break;
+
+                case '102':
+                    document.write("Name=Chotya<br> Marks=45%<br> Result=you are third rank");
+                    break;
+
+                case '103':
+                    document.write("Name=Gotya<br> Marks=65%<br> Result=you are second rank");
+                    break;
+
+                case '104':
+                    document.write("Name=Omya<br> Marks=33%<br> Result=you are fail");
+                    break;
+
+                case '105':
+                    document.write("Name=Vipin<br> Marks=40%<br> Result=you are pass");
+                    break;
+
+                default:
+                    document.write("Invalid Data");
+            }
+        }
+    </script>
+
+    Enter Your ID:- <input type="text" id="val1"><br>
+    <input type="button" value="Check Result" onclick="result()">
+
+</body>
+</html>

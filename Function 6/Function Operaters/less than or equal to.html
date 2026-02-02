@@ -1,0 +1,37 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+<script type="text/javascript" language="javascript">
+
+	function ltoet()
+	{
+	a=(document.getElementById("num1").value);
+	b=(document.getElementById("num2").value);
+		if(a<=b)
+		{
+		ab.value="True";
+		}
+		else
+		{
+		ab.value="False";
+		}
+	}
+
+</script>
+
+</head>
+
+<body>
+
+	<h1 style="font-family:cursive">Val-1 <= Val-2</h1>
+	<input type="text" id="num1" placeholder="Value-1" autofocus /><br />
+	<input type="text" id="num2" placeholder="Value2" /><br />
+	<input type="button" value="Result" onclick="ltoet()" />
+	<input type="text" id="ab" />
+
+</body>
+</html>

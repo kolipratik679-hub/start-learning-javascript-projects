@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onmouse</title>
+</head>
+<body>
+    <script>
+        function over(x)
+        {
+            x.vlue=x.style.width="500px";
+            x.value=x.style.height="700px";
+        }
+
+        function out(y)
+        {
+            y.value=y.style.width="300px";
+            y.value=y.style.height="500px";
+        }
+    </script>
+    
+    
+    <img src="" onmouseover="over(this)" onmouseout="out(this)">
+
+</body>
+</html>

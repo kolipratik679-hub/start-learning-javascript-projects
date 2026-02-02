@@ -1,0 +1,88 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+<script type="text/javascript" language="javascript">
+
+	//first
+	function subject()
+	{
+	var h=parseInt(document.getElementById("num1").value);
+	var e=parseInt(document.getElementById("num2").value);
+	var m=parseInt(document.getElementById("num3").value);
+	var sst=parseInt(document.getElementById("num4").value);
+	var gk=parseInt(document.getElementById("num5").value);
+	var computer=parseInt(document.getElementById("num6").value);
+	t=h+e+m+sst+gk+computer;
+	a.value=t;
+	}
+	
+	//second
+	function percentage()
+	{
+	var per=parseInt(document.getElementById("a").value);
+	b.value=per*100/600;
+	}
+	
+	//thitd
+	function grade()
+	{
+	var g=parseInt(document.getElementById("b").value);
+		if(g>=72)
+		{
+		c.value="A";		
+		}
+		else if(g>=62)
+		{
+		c.value="B";		
+		}
+		else if(g>=52)
+		{
+		c.value="c";		
+		}
+		else if(g<52)
+		{
+		c.value="D";		
+		}
+	}	
+	
+	//fourth
+	function result()
+	{
+	var r=parseInt(document.getElementById("b").value);
+		if(r>=52)
+		{
+		d.value="Congrats! You are Pass";
+		}
+		else if(r<52)
+		{
+		d.value="Sorry! You are Fail";
+		}	
+	}
+
+</script>
+
+</head>
+
+<body>
+
+	<input type="text" id="num1" autofocus /><br />
+	<input type="text" id="num2" /><br />
+	<input type="text" id="num3" /><br />
+	<input type="text" id="num4" /><br />
+	<input type="text" id="num5" /><br />
+	<input type="text" id="num6" /><br />
+	<input type="button" value="Total" onclick="subject()" />
+	<input type="text" id="a" /><br />
+	<input type="button" value="Percentege" onclick="percentage()" />
+	<input type="text" id="b" /><br />
+	<input type="button" value="Grade" onclick="grade()" />
+	<input type="text" id="c" /><br />
+	<input type="button" value="Result" onclick="result()" />
+	<input type="text" id="d" /><br />
+
+
+</body>
+</html>

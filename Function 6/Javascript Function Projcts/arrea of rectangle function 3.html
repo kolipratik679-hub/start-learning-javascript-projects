@@ -1,0 +1,29 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+<script type="text/javascript" language="javascript">
+
+	function triangle()
+	{
+	var l,w,a;
+	l=parseInt(document.getElementById("num1").value);
+	w=parseInt(document.getElementById("num2").value);
+	a=l*w;
+	area.value=a;
+	}
+	
+
+</script>
+</head>
+
+<body>
+
+	<input type="text" id="num1" placeholder="Base" /><br />
+	<input type="text" id="num2" placeholder="Height" /><br />
+	<input type="button" value="Area of Rectangle" onclick="triangle()" />
+	<input type="text" id="area" />
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onload</title>
+</head>
+<body>
+    <script>
+        function load()
+        {
+            alert("This page is loaded successfully")
+        }
+
+        function error()
+        {
+            alert("This page is not loaded")
+        }
+    </script>
+
+    <img src="Myimage1.jpg" onload="load()" onerror="error()" width="600px">
+
+</body>
+</html>

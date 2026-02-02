@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loop text</title>
+</head>
+<body>
+    <script>
+        function brock()
+        {
+            var a=document.getElementById("num1").value;
+
+            switch(a)
+            {
+                case '101':
+                    document.write("Name: Pratik<br> Marks: 88%<br> Result: Pass");
+                    break;
+
+                case '102': 
+                    document.write("Name: Chotya<br> Marks: 66%<br> Result: Pass");
+                    break;
+                
+                case '103': 
+                    document.write("Name: Gotya<br> Marks: 33%<br> Result: Fail");
+                    break;
+                    
+                case '104': 
+                    document.write("Name: Omya<br> Marks: 91%<br> Result: You Are First Rank");
+                    break;
+                    
+                default: 
+                    document.write("Invalid Data");   
+            }
+        }
+    </script>
+
+    <input type="number" id="num1" placeholder="Enter Your ID" autofocus>
+    <input type="button" value="Check Result" onclick="brock()">
+  
+</body>
+</html>

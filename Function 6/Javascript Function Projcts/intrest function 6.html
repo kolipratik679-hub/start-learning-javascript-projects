@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+<style>
+
+	form{background-color:red; height:200px; line-height:50px; width:50%;}
+	input{margin-left:20px;}
+	fieldset{background-color:#FFFF00; width:50%;}
+
+</style>
+
+<script type="text/javascript" language="javascript">
+
+	function amount()
+	{
+	var a=parseInt(document.getElementById("num1").value);
+	var b=parseInt(document.getElementById("num2").value);
+	var c=parseInt(document.getElementById("num3").value);
+	intr.value=a*b*c/100;
+	}
+	
+
+</script>
+
+</head>
+
+<body>
+
+<fieldset>
+<legend>INTREST</legend>
+<form>
+	Amount:-<input type="text" id="num1" autofocus /><br />
+	Time:-<input type="text" id="num2" /><br />
+	Percentage:-<input type="text" id="num3" /><br />
+	<input type="button" value="Intrest" onclick="amount()" />
+	<input type="text" id="intr" />
+</form>	
+</fieldset>
+	
+</body>
+</html>

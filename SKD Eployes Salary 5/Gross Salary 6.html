@@ -1,0 +1,68 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+<script type="text/javascript" language="javascript">
+
+	{
+	document.write("<h1>EMPLOY - I</h1>");
+	document.write("EMP ID= 1"+'<br>');
+	document.write("Employ Name"+'<br>');
+	}
+	var dept,bs,da,house,hra,ma,ta,gs;
+	dept="Account";
+	bs=7000;
+	document.write("Department= ",dept+'<br>');
+	document.write("Basic Salary= ",bs+'<br>');
+	if(dept=="Account")
+	{
+	document.write(da=bs*25/100+'<br>');
+	}
+	else
+	{
+	document.write(da=bs*15/100+'<br>');
+	}
+	if(bs<=10000)
+	{
+	document.write(house="House= Y"+'<br>');
+	}
+	else
+	{
+	document.write(house="House= N"+'<br>');
+	}
+	if(bs>=8000 && house=="House= N"+'<br>')
+	{
+	document.write(hra=bs*10/100+'<br>');
+	}
+	else
+	{
+	document.write(hra=bs*0/100+'<br>');
+	}
+	if(bs>5000 && dept=="Account")
+	{
+	document.write(ma=bs*5/100+'<br>');
+	}
+	else
+	{
+	document.write(ma=bs*0/100+'<br>');
+	}
+	if(dept=="Marketing")
+	{
+	document.write(ta=bs*5/100+'<br>');
+	}
+	else
+	{
+	document.write(ta=bs*0/100+'<br>');
+	}
+	gs=bs+da+hra+ma+ta;
+	{
+	document.write("Gross Salary= ",gs);
+	}
+
+</script>
+</body>
+</html>

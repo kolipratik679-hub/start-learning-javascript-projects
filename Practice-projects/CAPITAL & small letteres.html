@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onblur</title>
+</head>
+<body>
+    <script>
+        function big()
+        {
+            var a=document.getElementById("val1");
+            a.value=a.value.toUpperCase();
+        }
+        function small()
+        {
+            var b=document.getElementById("val2");
+            b.value=b.value.toLowerCase();
+        }
+    </script>
+    
+    
+    <input type="text" id="val1" onblur="big()" placeholder="Capital latter only">
+    <input type="text" id="val2" onblur="small()" placeholder="small latter only">
+
+</body>
+</html>

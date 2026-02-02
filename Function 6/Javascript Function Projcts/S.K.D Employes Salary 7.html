@@ -1,0 +1,212 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+
+<script type="text/javascript" language="javascript">
+
+	//DA
+	function daa()
+	{
+	var dept,bs;
+	dept=(document.getElementById("dept").value);
+	bs=(document.getElementById("bs").value);
+		if(dept=="account")
+		{
+		da.value=bs*25/100;
+		}
+		else
+		{
+		da.value=bs*15/100;
+		}
+	}
+	
+	//House
+	function housee()
+	{
+	var dept,bs;
+	dept=(document.getElementById("dept").value);
+	bs=(document.getElementById("bs").value);
+		if(bs<=10000)
+		{
+		house.value="Y";
+		}
+		else
+		{
+		house.value="N";
+		}
+	}
+
+	//HRA
+	function hraa()
+	{
+	var dept,house;
+	bs=(document.getElementById("bs").value);
+	house=(document.getElementById("house").value);
+		if(bs>=8000 && house=="N")
+		{
+		hra.value=bs*10/100;
+		}
+		else
+		{
+		hra.value=bs*0/100;
+		}
+	}
+	
+	//MA
+	function maa()
+	{
+	var dept,bs;
+	dept=(document.getElementById("dept").value);
+	bs=(document.getElementById("bs").value);
+		if(bs>=5000 || dept=="account")
+		{
+		ma.value=bs*5/100;
+		}
+		else
+		{
+		ma.value=bs*0/100;
+		}
+	}
+	
+	//TA
+	function taa()
+	{
+	var dept,bs;
+	dept=(document.getElementById("dept").value);
+	bs=(document.getElementById("bs").value);
+		if(dept=="marketing")
+		{
+		ta.value=bs*5/100;
+		}
+		else
+		{
+		ta.value=bs*0/100;
+		}
+	}
+	
+	//Gross Salary
+	function gss()
+	{
+	var bs,da,hra,ma,ta,gs;
+	bs=parseInt(document.getElementById("bs").value);
+	da=parseInt(document.getElementById("da").value);
+	hra=parseInt(document.getElementById("hra").value);
+	ma=parseInt(document.getElementById("ma").value);
+	ta=parseInt(document.getElementById("ta").value);
+	gs=bs+da+hra+ma+ta;
+	ans.value=gs;
+	}
+
+	//PF
+	function pff()
+	{
+	var bs,da,a,
+	bs=parseInt(document.getElementById("bs").value);
+	da=parseInt(document.getElementById("da").value);
+	a=bs+da;
+		if(a<=8500)
+		{
+		pf.value=bs*10/100;
+		}
+		else
+		{
+		pf.value=bs*0/100;
+		}
+	}
+	
+	//TDS
+	function tdss()
+	{
+	var bs=(document.getElementById("bs").value);
+	var pf=(document.getElementById("pf").value);
+		if(pf==bs*0/100)
+		{
+		tds.value=bs*5/100;
+		}
+		else
+		{
+		tds.value=bs*0/100;
+		}
+	}
+	
+	//Net Salary
+	function nss()
+	{
+	var ans=parseInt(document.getElementById("ans").value);
+	var pf=parseInt(document.getElementById("pf").value);
+	var tds=parseInt(document.getElementById("tds").value);
+	var ab=ans-pf-tds;
+	ns.value=ab;
+	}
+	
+	//Grade
+	function grade()
+	{
+	var ns=(document.getElementById("ns").value);
+		if(ns<=5000)
+		{
+		gr.value="D";
+		}
+		else if(ns>5000 && ns<8000)
+		{
+		gr.value="C";
+		}
+		else if(ns<11000 && ns>8000)
+		{
+		gr.value="B";
+		}
+		else if(ns>=11000)
+		{
+		gr.value="A";
+		}
+	}
+	
+
+</script>
+
+
+</head>
+
+<body>
+
+	<h1 style="font-family:cursive; color:#CCCCCC; background-color:#000000">S.K.D EMPLOY SALARY</h1>
+	<input type="text" placeholder="Emp ID" autofocus /><br />
+	<input type="text" placeholder="Employ Name" /><br />
+	<input type="text" id="dept" placeholder="Department" /><br />
+	<input type="text" id="bs"  placeholder="Basic Salary" /><br />
+	
+	<input type="button" value="DA" onclick="daa()" />
+	<input type="text" id="da" /><br />
+	
+	<input type="button" value="House" onclick="housee()" />
+	<input type="text" id="house" /><br />
+	
+	<input type="button" value="HRA" onclick="hraa()" />
+	<input type="text" id="hra"  /><br />
+	
+	<input type="button" value="MA" onclick="maa()" />
+	<input type="text" id="ma" /><br />
+	
+	<input type="button" value="TA" onclick="taa()" />
+	<input type="text" id="ta" /><br />
+	
+	<input type="button" value="Gross Salary" onclick="gss()" />
+	<input type="text" id="ans" /><br />
+	
+	<input type="button" value="PF" onclick="pff()" />
+	<input type="text" id="pf" /><br />
+	
+	<input type="button" value="TDS" onclick="tdss()" />
+	<input type="text" id="tds" /><br />
+	
+	<input type="button" value="Net Salary" onclick="nss()" />
+	<input type="text" id="ns" /><br />
+	
+	<input type="button" value="Grade" onclick="grade()" />
+	<input type="text" id="gr" /><br />
+
+
+</body>
+</html>
